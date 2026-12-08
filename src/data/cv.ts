@@ -29,7 +29,7 @@ export interface CvData {
     title: string;
   };
   hero: {
-    initials: string;
+    avatarUrl: string;
     name: string;
     role: string;
     summary: string;
@@ -81,9 +81,6 @@ export interface CvData {
   contact: {
     heading: string;
     subtext: string;
-    /** Replace "#" with e.g. "/ebrahim-ali-cv.pdf" placed in public/ */
-    cvPdfUrl: string;
-    downloadCvLabel: string;
     emailLabel: string;
     phoneLabel: string;
     locationLabel: string;
@@ -108,7 +105,7 @@ export const cvDataByLocale: Record<Locale, CvData> = {
       title: "Ebrahim Ali — Full-Stack Developer | CV & Portfolio",
     },
     hero: {
-      initials: "EA",
+      avatarUrl: "/profile.jpg",
       name: "EBRAHIM ALI",
       role: "FULL-STACK DEVELOPER",
       summary:
@@ -314,8 +311,6 @@ export const cvDataByLocale: Record<Locale, CvData> = {
       heading: "Let’s build something.",
       subtext:
         "Open to full-stack and interactive 3D web opportunities. Feel free to reach out.",
-      cvPdfUrl: "#",
-      downloadCvLabel: "Download PDF CV",
       emailLabel: "Email",
       phoneLabel: "Phone",
       locationLabel: "Location",
@@ -338,7 +333,7 @@ export const cvDataByLocale: Record<Locale, CvData> = {
       title: "إبراهيم علي — مطور ويب متكامل | السيرة الذاتية ومعرض الأعمال",
     },
     hero: {
-      initials: "EA",
+      avatarUrl: "/profile.jpg",
       name: "إبراهيم علي",
       role: "مطور ويب متكامل (Full-Stack)",
       summary:
@@ -544,8 +539,6 @@ export const cvDataByLocale: Record<Locale, CvData> = {
       heading: "لنبنِ شيئاً مميزاً.",
       subtext:
         "متاح لفرص العمل والمشاريع في تطوير الويب المتكامل وتجارب الويب ثلاثية الأبعاد. يسعدني تواصلك.",
-      cvPdfUrl: "#",
-      downloadCvLabel: "تحميل السيرة الذاتية PDF",
       emailLabel: "البريد الإلكتروني",
       phoneLabel: "الهاتف",
       locationLabel: "الموقع",

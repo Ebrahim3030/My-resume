@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 
 export function HeroHeader() {
@@ -19,8 +20,15 @@ export function HeroHeader() {
             boxShadow: "0 0 60px rgba(99, 102, 241, 0.35)",
           }}
         />
-        <div className="font-display absolute inset-[6px] flex items-center justify-center rounded-full bg-[#121216] text-5xl font-bold text-[#A1A1AA] sm:text-[56px]">
-          {hero.initials}
+        <div className="absolute inset-[6px] overflow-hidden rounded-full bg-[#121216]">
+          <Image
+            src={hero.avatarUrl}
+            alt={hero.name}
+            fill
+            priority
+            sizes="(max-width: 640px) 176px, 220px"
+            className="object-cover object-[50%_18%]"
+          />
         </div>
       </div>
 
