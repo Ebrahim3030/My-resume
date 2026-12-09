@@ -154,7 +154,7 @@ export const cvDataByLocale: Record<Locale, CvData> = {
     education: {
       heading: "EDUCATION",
       degree: "B.E. in Computer Science & Engineering",
-      institution: "MSRIT (Ramaiah Institute of Technology), Bangalore",
+      institution: "MSRIT (Ramaiah Institute of Technology), Bangalore, India",
       summary:
         "Strong academic standing with a solid foundation in data structures, algorithms, databases, operating systems and computer graphics fundamentals.",
     },
@@ -268,7 +268,7 @@ export const cvDataByLocale: Record<Locale, CvData> = {
         description:
           "Interactive bespoke 3D fine jewelry configurator allowing real-time customization of metals, gemstones, diamond cuts, head/setting styles, band profiles, and camera controls on GPU-rendered GLB models.",
         side: "left",
-        stack: ["Next.js", "TypeScript", "3D Web / WebGL", "Tailwind"],
+        stack: ["Next.js","React", "TypeScript", "3D Web / WebGL", "Tailwind"],
         previewLabel: "3D Ring Configurator · shapediver.vercel.app",
         thumbnail: "/projects/ijewel3d-studio.jpg",
         liveDemoUrl: "https://shapediver.vercel.app/",
@@ -279,7 +279,7 @@ export const cvDataByLocale: Record<Locale, CvData> = {
         description:
           "Full-stack multi-currency accounting and inventory ERP with strict currency isolation, balanced double-entry bookkeeping, chart of accounts, cash boxes, custody tracking, real-time posting, and financial/stock reports.",
         side: "right",
-        stack: ["Next.js", "TypeScript", "PostgreSQL", "Tailwind"],
+        stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Tailwind"],
         previewLabel: "Accounting & Inventory ERP · Vercel",
         thumbnail: "/projects/accounting-inventory-erp.png",
         liveDemoUrl: "https://stock-management-alpha-flax.vercel.app/",
@@ -290,7 +290,7 @@ export const cvDataByLocale: Record<Locale, CvData> = {
         description:
           "Comprehensive K–12 educational platform covering Saudi curriculum subjects with organized video lessons, study notes, downloadable PDF books, optional Google sign-in for student progress tracking, and teacher submission workflows.",
         side: "left",
-        stack: ["Next.js", "TypeScript", "PostgreSQL", "Tailwind"],
+        stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Tailwind"],
         previewLabel: "EdTech Platform · alwajeb.net",
         thumbnail: "/projects/alwajeb-platform.jpg",
         liveDemoUrl: "https://alwajeb.net/",
@@ -382,7 +382,7 @@ export const cvDataByLocale: Record<Locale, CvData> = {
     education: {
       heading: "التعليم",
       degree: "بكالوريوس هندسة وعلوم الحاسب",
-      institution: "معهد رامايا للتكنولوجيا (MSRIT)، بنغالور",
+      institution: "معهد رامايا للتكنولوجيا (MSRIT)، بنغالور، الهند",
       summary:
         "سجل أكاديمي متميز مع أساس متين في هياكل البيانات، والخوارزميات، وقواعد البيانات، وأنظمة التشغيل، وأساسيات رسوميات الحاسب.",
     },
