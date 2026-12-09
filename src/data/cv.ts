@@ -273,17 +273,17 @@ export const cvDataByLocale: Record<Locale, CvData> = {
         thumbnail: "/projects/ijewel3d-studio.jpg",
         liveDemoUrl: "https://shapediver.vercel.app/",
       },
-      {
-        id: "accounting-inventory-erp",
-        title: "Multi-Currency Accounting & Inventory System",
-        description:
-          "Full-stack multi-currency accounting and inventory ERP with strict currency isolation, balanced double-entry bookkeeping, chart of accounts, cash boxes, custody tracking, real-time posting, and financial/stock reports.",
-        side: "right",
-        stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Tailwind"],
-        previewLabel: "Accounting & Inventory ERP · Vercel",
-        thumbnail: "/projects/accounting-inventory-erp.png",
-        liveDemoUrl: "https://stock-management-alpha-flax.vercel.app/",
-      },
+      // {
+      //   id: "accounting-inventory-erp",
+      //   title: "Multi-Currency Accounting & Inventory System",
+      //   description:
+      //     "Full-stack multi-currency accounting and inventory ERP with strict currency isolation, balanced double-entry bookkeeping, chart of accounts, cash boxes, custody tracking, real-time posting, and financial/stock reports.",
+      //   side: "right",
+      //   stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Tailwind"],
+      //   previewLabel: "Accounting & Inventory ERP · Vercel",
+      //   thumbnail: "/projects/accounting-inventory-erp.png",
+      //   liveDemoUrl: "https://stock-management-alpha-flax.vercel.app/",
+      // },
       {
         id: "alwajeb-platform",
         title: "Alwajeb — Saudi Curriculum Education Platform",
